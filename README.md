@@ -1,10 +1,11 @@
 ### Hi, I'm Maurice
 
-I make free tools for music producers under the name **SomewhatPaid**.
+I make tools for music producers.
 
 - **[Fruitcase](https://github.com/MauriceVanMental/Fruitcase)**: use your FL Studio plugins (Sytrus, Harmor, FLEX, the Fruity effects) in any DAW.
 - **[Graft](https://github.com/MauriceVanMental/Graft)**: turn FL Studio projects into Ableton Live 12 sets.
+- **[Producle](https://producle.com)**: ear training as a game. Nine new listening puzzles every day.
 
-Both are for Windows and open source. Found a bug or missing something? Open an issue on the project's page.
+Fruitcase and Graft are free, open source and for Windows. Found a bug or missing something? Open an issue on the project's page.
 
-If they're useful to you, you can [support me on Ko-fi](https://ko-fi.com/somewhatpaid).
+SomewhatPaid is my software label. It belongs to UNPAID, the fashion brand I run alone.
