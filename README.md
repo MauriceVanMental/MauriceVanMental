@@ -2,7 +2,7 @@
 
 I make tools for music producers.
 
-- **[Fruitcase](https://github.com/MauriceVanMental/Fruitcase)**: use your FL Studio plugins (Sytrus, Harmor, FLEX, the Fruity effects) in any DAW.
+- **[Fruitcase](https://github.com/MauriceVanMental/Fruitcase)**: use ALL your FL Studio plugins (Sytrus, Harmor, FLEX, the Fruity effects) in any DAW.
 - **[Graft](https://github.com/MauriceVanMental/Graft)**: turn FL Studio projects into Ableton Live 12 sets.
 - **[Producle](https://producle.com)**: ear training as a game. Nine new listening puzzles every day.
 
